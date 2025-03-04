@@ -3,7 +3,7 @@ Todo lugar fisico é uma "localidade".
 
 Então temos situações que uma igreja é uma localidade.
 
-Pense na casa de convivencia de nuporanga.
+Pense na casa de convivencia de Nuporanga.
 
 - Ela não pertecence a uma paroquia, é um local (que tem um endereço fisico).
 - Um Seminario, também não pertence a uma paroquia.
